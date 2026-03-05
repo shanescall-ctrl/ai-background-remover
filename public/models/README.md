@@ -1,7 +1,9 @@
-Place SAM ONNX models here:
+Place MobileSAM ONNX models in this directory:
 
-- /public/models/sam_encoder.onnx
-- /public/models/sam_decoder.onnx
+- /public/models/mobile_sam_encoder.onnx
+- /public/models/mobile_sam_decoder.onnx
 
-Recommended: MobileSAM ONNX encoder + decoder pair with input/output names
-compatible with the defaults used in lib/sam.ts.
+They will be loaded in the browser via:
+
+- /models/mobile_sam_encoder.onnx
+- /models/mobile_sam_decoder.onnx
